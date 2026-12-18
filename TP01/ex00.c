@@ -24,3 +24,4 @@ while (b < 2) {
 printf("%d", total);
 return 0;
 }
+}
