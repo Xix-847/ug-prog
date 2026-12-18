@@ -14,7 +14,6 @@ double x1,x2,x;
 int delta; 
 int racine_delta;
 delta=b*b-4*a*c;
-racine_delta=sqrt(delta);
 if (delta>0){
     printf("Il existe 2 solutions\n");
     x1=(-b-sqrt(delta))/(2.0*a);
