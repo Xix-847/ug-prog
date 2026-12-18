@@ -11,8 +11,7 @@ Welcome to GDB Online.
 int main(void){
 int a=1;int b=1;int c=1;
 double x1,x2,x;
-int delta; 
-int racine_delta;
+int delta;
 delta=b*b-4*a*c;
 if (delta>0){
     printf("Il existe 2 solutions\n");
